@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/assets/css/main.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <h1>Anime <span>Explorer</span></h1>
+            <div class="row" id="tabs">
+                <button class="tab on" data-v="catalog">Каталог</button>
+                <button class="tab" data-v="fav">♥ Избранное <b id="nf"></b></button>
+                <button class="tab" data-v="list">Мой список <b id="nl"></b></button>
+            </div>
+            <div class="row" id="ctl" style="margin-top:10px">
+                <input id="q" type="search" placeholder="Поиск аниме по названию…" autocomplete="off">
+                <select id="genre">
+                    <option value="">Все жанры</option>
+                </select>
+                <select id="sort">
+                    <option value="popularity">По популярности</option>
+                    <option value="score">По рейтингу</option>
+                </select>
+            </div>
+            <div class="row" id="sub" style="margin-top:10px;display:none"></div>
+            <div class="hist" id="hist"></div>
+        </div>
+    </header>
+
+    <main>
+        <div id="out"></div>
+        <div class="pager" id="pager"></div>
+    </main>
+
+    <dialog id="dlg"></dialog>
+
+    <script src="./src/assets/js/main.js"></script>
+</body>
+
+</html>
